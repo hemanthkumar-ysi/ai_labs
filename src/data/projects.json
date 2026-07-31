@@ -398,17 +398,17 @@
     "title": "Voice Agent",
     "description": "Interacts directly with patients via automated voice calls to send reminders, follow up on missed visits, and schedule doctor appointments, streamlining clinic workflows.",
     "client": "Medicare Clinic",
-    "demo_url": "https://patient-remainder.onrender.com/index/",
+    "demo_url": "https://ailabs.youngsoft.com/janus/voice-agent/",
     "color": "#3b82f6",
     "gradient": "linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%)",
-    "image": "/images/medicare-call-assistant.png",
+    "image": "/images/voice-call-assistant.png",
     "use_iframe": false,
     "types": [
       "patient&clinic portals",
       "voice"
     ],
     "screenshots": [
-      "/images/medicare-call-assistant.png"
+      "/images/voice-call-assistant.png"
     ],
     "features": [
       {
